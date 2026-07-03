@@ -1,0 +1,18 @@
+# Dependencies
+**/node_modules
+
+# Environment Variables
+**/.env
+
+# Build folders
+**/dist
+
+# Logs
+*.log
+
+# VS Code
+.vscode
+
+# OS
+.DS_Store
+Thumbs.db
